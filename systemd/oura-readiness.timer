@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Oura readiness check daily at 09:00 local time
+
+[Timer]
+OnCalendar=*-*-* 09:00:00
+Persistent=true
+RandomizedDelaySec=60
+Unit=oura-readiness.service
+
+[Install]
+WantedBy=timers.target

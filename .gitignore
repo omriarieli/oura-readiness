@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.env
+
+# never commit credentials (they live in $HOME, not the repo — belt and suspenders)
+.oura_token
+.ntfy_topic

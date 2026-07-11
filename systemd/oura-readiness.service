@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Oura exercise readiness check (push to ntfy)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/oura-readiness.py
+StandardOutput=journal
+StandardError=journal
